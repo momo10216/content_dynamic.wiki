@@ -13,7 +13,12 @@ Follow these steps:
 * Now you can use any plugins installed
 
 # Supported tags
-
 | Tag | Parameter | Description |
 |:----|:----------|:------------|
 | date  | format (optional)  | Will add current date/time with special format (see PHP date).  |
+
+# Examples
+## Current year (good for copyright notes)
+    {date format=[Y]}
+## Current date using the European date format
+    {date format=[d.m.Y]}
